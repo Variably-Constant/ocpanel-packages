@@ -1,0 +1,31 @@
+Package: ocserv
+Architecture: arm64
+Version: 1.6.1-1+ocpanel1
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 5821
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: ssl-cert, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.38), libcjose0 (>= 0.6.0), libcrypt1 (>= 1:4.1.0), libcurl3t64-gnutls (>= 7.16.2), libev4t64 (>= 1:4.04), libgmp10 (>= 2:6.3.0+dfsg), libgssapi-krb5-2 (>= 1.14+dfsg), libhogweed6t64 (>= 3.10~), libidn2-0 (>= 2.0.0), libjansson4 (>= 2.14), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), liblz4-1 (>= 0.0~r130), libmaxminddb0 (>= 1.0.2), libnettle8t64 (>= 3.10~), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7), liboath0t64 (>= 1.8.0), libp11-kit0 (>= 0.25.1), libpam0g (>= 0.99.7.1), libprotobuf-c1 (>= 1.0.1), libradcli4 (>= 1.2.11), libreadline8t64 (>= 6.0), libseccomp2 (>= 0.0.0~20120605), libsystemd0, libtalloc2 (>= 2:2.6.0), libtasn1-6 (>= 4.14), libunistring5 (>= 1.1)
+Recommends: ca-certificates, dnsmasq, iproute2, iputils-ping | inetutils-ping
+Suggests: freeradius, haproxy
+Filename: pool/main/o/ocserv/ocserv_1.6.1-1+ocpanel1_arm64.deb
+Size: 2143080
+MD5sum: 578480988ee6058c29c83afed280cc0f
+SHA1: 75bd762120b853c02c7ac9e66d208f83deac04e2
+SHA256: acde920594e53ae5f63dde9b8dffd26ad754466fd8c3df5aadd0f59daa98a5e0
+SHA512: 140463e32870ce1e3cfc69159a8ce0a9c634a600ca6a7ccab1fd3ffd4de12f7f080840014a2c20753784f29901b0365b78d225f9f8f0fe0433027c97b886798a
+Homepage: https://ocserv.openconnect-vpn.net/
+Description: OpenConnect VPN server (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect server (ocserv) is an SSL VPN server. Its purpose is to be a
+ secure, small, fast and configurable VPN server. It implements the OpenConnect
+ SSL VPN protocol, and has also (currently experimental) compatibility with
+ clients using the AnyConnect SSL VPN protocol. The OpenConnect VPN protocol
+ uses the standard IETF security protocols such as TLS 1.2, and Datagram TLS to
+ provide the secure VPN service.
+ .
+ This build has ocpanel's patches and links ocserv to a GnuTLS of its own
+ in /usr/lib/ocserv/gnutls, built with leancrypto for ML-KEM key exchange and
+ ML-DSA keys, with the certtool and gnutls-cli built with it. The system's
+ GnuTLS stays as it is.
+

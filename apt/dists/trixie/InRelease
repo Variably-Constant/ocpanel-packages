@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 armhf
+Codename: trixie
+Components: main
+Date: Thu, 24 Dec 2026 14:52:12 +0000
+Label: ocpanel
+Origin: packages.ocpanel.app
+Suite: trixie
+MD5Sum:
+ e4ca886f360dcfc140e4292d077f575c             2259 main/binary-amd64/Packages
+ 4180819d8838fbb1c8d2af3337dd03ce             1237 main/binary-amd64/Packages.gz
+ 1879132e42fb6e429012c06261bf8d85             2259 main/binary-arm64/Packages
+ 7c03a862d36a8abf058cc06949a36d40             1241 main/binary-arm64/Packages.gz
+ 5a41a5eb682ea540ac0c1ba58df7061f             2259 main/binary-armhf/Packages
+ 1c91986e12ef681c204e6b8d4e3f0840             1244 main/binary-armhf/Packages.gz
+ 7a092d0450e9294f4dfa7eb45dc9e1b2             3058 main/source/Sources
+ f7a641433df6819dc2cdf6ef9641909c             1474 main/source/Sources.gz
+SHA1:
+ 83d3a0cfca803fa9a4a902020727d0df6ef44186             2259 main/binary-amd64/Packages
+ 1ac4fdc0e7d14a4ddd3d31948b5d8146d6d84162             1237 main/binary-amd64/Packages.gz
+ 8bbab49ae381a1d691cce25bfa2e087138c947f0             2259 main/binary-arm64/Packages
+ 26a31d88d0e315591783e0dfdaaf115a762b9403             1241 main/binary-arm64/Packages.gz
+ 4551937f3112ff561e4c959a4796be246f8496d4             2259 main/binary-armhf/Packages
+ 3649a2acef7d53dc38570fb58c4cf44035ef0323             1244 main/binary-armhf/Packages.gz
+ 7299b63fc5112e3aff96e1cf4a2c1d8719fc06d6             3058 main/source/Sources
+ 59023d46f5f8697b6873b02ce8705eecab4b677e             1474 main/source/Sources.gz
+SHA256:
+ b74c4319d27f03d1ecb52c7f675fdfe9baec546f394f787eaf4228f83ee7003d             2259 main/binary-amd64/Packages
+ c3dd6e8015f5d4ebdba94e00baf2807c212ad35b15fbefd1b913c39336f6a815             1237 main/binary-amd64/Packages.gz
+ 831431367e1da3080cd5ae00b9c7d6a0d7c23e0f30d1f570c06a9463c1cb20fa             2259 main/binary-arm64/Packages
+ 79c8b52e1cc8934f8c4acc00e554c85c59b494c2a81cc00c0be5ab9f86580610             1241 main/binary-arm64/Packages.gz
+ 2c0223b373abfe1bf61e091dd4e9df54e3bdbd5d50b9663cd772cf1b0d608ea6             2259 main/binary-armhf/Packages
+ 282a0452cda542d228972399fffebbb07fcb7a81afb2a8891524ffe7059efa85             1244 main/binary-armhf/Packages.gz
+ a1054a9a0aa394737b9c804489509a640efa6c06d22ec3f3c1a43bad39d17efb             3058 main/source/Sources
+ 24533d9be8b6fdbb41457b04a5dc3ed1b0f6ef970a22ba9351999ed0be303ce6             1474 main/source/Sources.gz
+SHA512:
+ 15db2776cb6cefdbd139437a373751fb67ac490209694c4951f3c606fb422bb32cd4e6f9cd840c3594e7e19b5a88581cf449a21efed398c885c213cf50429aa8             2259 main/binary-amd64/Packages
+ a109e901c287588dd5acb8f75deaa45149622beab12c7bc38453a3341b1b67524e69fa054fc28208d9d29deb32175f4cd8999e971b06cfb048656eb2b69cec61             1237 main/binary-amd64/Packages.gz
+ 222feb32ad8298a048017443c648b5d3e5b4b8f51761409197a32e95964a6928d9a9e09a88a15c4bb9539b66215702f805af5a76b6ad5c0e002e7036c74501cb             2259 main/binary-arm64/Packages
+ 4f6272b12845818b1899b93cfa06dcf024cc2694ff377774fef2818f3bf82a9de34a9d9ac25dc515f61181e77dfe58f6766d18e00b3832f00c8c705863a11bcc             1241 main/binary-arm64/Packages.gz
+ 2008ca454470ce2c5f4548e773781fd61eb5657b7b69b96440e653ead8ad3119a9de14f640250669aaa87fd53ea88c0a99110612665fa99d336b17e15abf6719             2259 main/binary-armhf/Packages
+ 564c4e19f29e03e1e8baa58365e6d781bd0edc2663c31c587ffb47397198992cb1146e3641ef857c4a8c0134d3b0550c229d97ea85158433a2e98be3c9f2152c             1244 main/binary-armhf/Packages.gz
+ 6886e993196cee3e8a469cfc706c3dafdfe2fbbb499a4eea59dc1a96e3e2777006dafae0e3d3d41cd1ad6182be57d74df41092a9424e0cbc0d12608fb61e9e6c             3058 main/source/Sources
+ bbe36b4ea37765f1464cdafa7cea3040a1ef37f184df5aab7726dc7f9a6961054d5197a0eaf0cc4845a79924d2d73c9ce1bad183040ba7cc228fd241367ad1c3             1474 main/source/Sources.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRVa/Bl/1GCmiLRmWLgqPoX5oSQ6wUCay0xnAAKCRDgqPoX5oSQ
+6weVAQDULjite4h0Nb6OGqFs92c8Q9nQRFJjPsb5zScM+uM0hAEAp89NJirYaX3O
+luLI+5iuoJXU2Bowvse3eF/Y/e19jAY=
+=i+es
+-----END PGP SIGNATURE-----
