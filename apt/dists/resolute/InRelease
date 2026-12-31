@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 armhf
+Codename: resolute
+Components: main
+Date: Thu, 31 Dec 2026 15:45:19 +0000
+Label: ocpanel
+Origin: packages.ocpanel.app
+Suite: resolute
+MD5Sum:
+ 111435d193c1894f4d4c8928d16f8c24             4207 main/binary-amd64/Packages
+ 2dbf5aae96a1f097ea89c47a2eb4bcc5             1641 main/binary-amd64/Packages.gz
+ 1b4f989d17821c1fe269e7c4328dad82             4207 main/binary-arm64/Packages
+ 6b00cacefdc5bc88916a10e6b2683f33             1643 main/binary-arm64/Packages.gz
+ f35df530b75a94452fecc12a6c649dcc             4207 main/binary-armhf/Packages
+ 860ac0b0635d79fec7d7de7924d5efbd             1640 main/binary-armhf/Packages.gz
+ 7e75fe84c7c730fa28d0117a4cc2797c             3163 main/source/Sources
+ a0e1ca5730cd1fb49598f1a19b4ffc89             1425 main/source/Sources.gz
+SHA1:
+ bf560171f870400b3e445ce5c7049944d413eb5d             4207 main/binary-amd64/Packages
+ 3a7112d977ee1e6a6189be8b0cd2d26407817bfd             1641 main/binary-amd64/Packages.gz
+ 237d186f2c9ff30b04af53e103316c2ea9e94ce6             4207 main/binary-arm64/Packages
+ 9866383a810a4a038f63603f5b6e9f2bd088b400             1643 main/binary-arm64/Packages.gz
+ 751ffd463ea9d31537954b143007f2036ded27da             4207 main/binary-armhf/Packages
+ 0a337fa64596d571c3446a9780c5adc4fde28b17             1640 main/binary-armhf/Packages.gz
+ 1b107a87243c2d435f870a28222435269c9ebc42             3163 main/source/Sources
+ 20a9ffccb2d2a0e288a3e752941a9f6852f30e5e             1425 main/source/Sources.gz
+SHA256:
+ 8af5890b3799e16b64939e1ec7a99e3a0bae12ad203a916fddc19b74e4fccd46             4207 main/binary-amd64/Packages
+ 449ad9eb1a2b9c2d5670e9f95436f9e6f04c24f99ccc98f2786625e44268404a             1641 main/binary-amd64/Packages.gz
+ 51e4ae20e069dccf10438bbb4290f3183e30f8345104477a83eab0131d97825d             4207 main/binary-arm64/Packages
+ a01a0b201787e7338fd79853d23c9c1cf7b140380689b1a7b32dc364f700c678             1643 main/binary-arm64/Packages.gz
+ 153dec149011319b2a21988e5034f0db40bf4d56645be37affaa1467e00c30ce             4207 main/binary-armhf/Packages
+ d5dee1d53f0d296d2584e6b22f4ccf3d7a3a5e061e6395317f9d511fdd3ea8bb             1640 main/binary-armhf/Packages.gz
+ f273f70017439b9fdf71cb879c5ea210f5647588f73264543b9753593c3a3b86             3163 main/source/Sources
+ 391b12ea0e8235db6fb1fe5f74c651f91a0f5d287efc2769985943e299c5a268             1425 main/source/Sources.gz
+SHA512:
+ 87f7bc4b4cd08fa3a3f830a7ceb66333140a0dca70587dd885b0b7294ae646b5ac07066b522cc52400268fe59d19a1147307f62601151e7c05d6f48cd16963a4             4207 main/binary-amd64/Packages
+ e30a530fb60de8c7bb11ae445a64a60af6cb210b48fb4edfd8d19799ad04b46edf21de58b2749f7a704c63ab3de96727c3d144de8da54d3466d7441ab109d43b             1641 main/binary-amd64/Packages.gz
+ 9f995391a1158b9b706bdd9013ae812ba3edc08e08068dcb3e8097ec49884bf1c59dc386c7f60f256b3096d4318862a582e2203615bb715f1cc368bfd332ad0c             4207 main/binary-arm64/Packages
+ 48276969595348b6127976c6e4e65f69c73372243a875eda28299599bd41c4fb4f0c115659b76c1903c16b8fd4d23dc7ceee3184da8401b67987c38e99a6992b             1643 main/binary-arm64/Packages.gz
+ 7c152a19677a2d8a572f20f9a64ce334dca90336f2b2166508a401b2641e9de7c5164d9dee216b395251481ed93483ce8710f0e4ba0706c55f11c220333e4a61             4207 main/binary-armhf/Packages
+ 0b831980d8e85aba20aba6fe48772b5084e114fe04a4cb4e71524e1471e2488831bdbf9faec52e313af82b0e8aa84fc69c1f1b97b1e1e0c56f30e1988c9e60b9             1640 main/binary-armhf/Packages.gz
+ d2eb2365fe004cecf76e567c3492f3987b884ef8c9da0cc0bae6560215263f0804add76e0a90ea535fadb5346c21e1d33e893835a6e85e8d6b398ec4da308cab             3163 main/source/Sources
+ 7229d6f7af3f93459bbaaf1a7d4e8f5cbaea9a9fef2abb838d72832ee074e119388700089e2b879ddf1ce13dbcacf6474d611d062f40d481f6a829bcefe42063             1425 main/source/Sources.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRVa/Bl/1GCmiLRmWLgqPoX5oSQ6wUCazZ4jwAKCRDgqPoX5oSQ
+6yaxAP0ahBDEPb5mfjMlPDQLRnRggTWashn5RI8dU7NE8yN4qAD+Ix4Ivp/uLQ3S
+8JNoBAflcxb9cLnzFfdMY6Pw0/nXMAs=
+=5ntD
+-----END PGP SIGNATURE-----

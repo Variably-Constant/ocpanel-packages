@@ -1,0 +1,76 @@
+Package: libopenconnect-dev
+Architecture: arm64
+Version: 9.21-1+ocpanel3~noble
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 80
+Depends: liblz4-dev, libopenconnect5 (= 9.21-1+ocpanel3~noble), libp11-kit-dev, libpcsclite-dev, libproxy-dev, libpskc-dev, libstoken-dev, libxml2-dev, zlib1g-dev
+Filename: pool/main/o/openconnect/noble/libopenconnect-dev_9.21-1+ocpanel3~noble_arm64.deb
+Size: 32592
+MD5sum: 9c31e6e09ab7f8f2ed2a52a36ec69441
+SHA1: 0a7b63c0cd34c83de1cf8c1dfd356e39eed804e7
+SHA256: b09826c9ae3146e2de15fb86cddbef766f2abf1eca7069e5e6d066fdb4023f3e
+SHA512: 1e19bef4bf9dd65c7617bde4c907a44f568f86ab629d9157d40788a3135d074b552c5426655d270f8cbdf8bef36fa815639cf7a5b48152576a5f79260440ccfd
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - development files
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the header and development files.
+
+Package: libopenconnect5
+Architecture: arm64
+Version: 9.21-1+ocpanel3~noble
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 2678
+Depends: libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), liblz4-1 (>= 0.0~r130), libp11-kit0 (>= 0.25.1), libpcsclite1 (>= 1.3.0), libproxy1v5 (>= 0.5.3), libpskc0t64 (>= 2.6.4), libstoken1t64 (>= 0.6), libtasn1-6 (>= 4.14), libtss2-esys-3.0.2-0t64 (>= 2.3.1), libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tctildr0t64 (>= 3.0.1), libunistring5 (>= 1.1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0)
+Recommends: ca-certificates
+Filename: pool/main/o/openconnect/noble/libopenconnect5_9.21-1+ocpanel3~noble_arm64.deb
+Size: 1295250
+MD5sum: cc71c514ed91ab49cb746ad163eab1a3
+SHA1: 0cfd9c37969b225fb5267e53bed7fb5e28aaaec9
+SHA256: 1b9ad1765c84f6328221ad7610be0731c5c576f306ab6dbf2e22d03bab506585
+SHA512: 98414d44131d9cbcbcdc52c5092b955db109faf91b8037e323862a71e23e5b4a5f90f17eb75b3662b1558a0bafab41df60fb69c586010262b03d34bae40c5fca
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - shared library (GnuTLS 3.8.14, leancrypto 1.9.1, nettle 3.10.2)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the shared library, which NetworkManager's OpenConnect
+ plugin uses. The library contains a GnuTLS of its own, built with leancrypto
+ for ML-KEM key exchange, and a nettle of its own on a release whose nettle is
+ older than GnuTLS needs.
+
+Package: openconnect
+Architecture: arm64
+Version: 9.21-1+ocpanel3~noble
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 4559
+Depends: libopenconnect5 (= 9.21-1+ocpanel3~noble), procps, vpnc-scripts, libc6 (>= 2.38), libproxy1v5 (>= 0.5.3), libxml2 (>= 2.7.4)
+Recommends: python3
+Suggests: bash-completion, xdg-utils
+Filename: pool/main/o/openconnect/noble/openconnect_9.21-1+ocpanel3~noble_arm64.deb
+Size: 796832
+MD5sum: 944ba76e0f2984c1aca2963b13b4ff67
+SHA1: 1c41c55f510dc6b4e88575cfbd0913b8b59c3054
+SHA256: b2c1a04973a9780299b215e4a91e40099e663541619ce7d6d3edde6244ff4d8d
+SHA512: 95ec2244ce65add89ad552c9d3c027d24f98e781a5f600549365319a8ba353fb5abf6dc7752eb93f9746db768b1adac86fe1f4a99e607dbf64b3498859912194
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs (GnuTLS 3.8.14, leancrypto 1.9.1, nettle 3.10.2)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This build has a GnuTLS of its own inside of libopenconnect, built with
+ leancrypto for ML-KEM key exchange and ML-DSA keys, and with a nettle of its
+ own on a release whose nettle is older than GnuTLS needs. The system's GnuTLS
+ stays as it is.
+

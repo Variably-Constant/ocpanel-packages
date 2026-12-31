@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 armhf
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 21:52:47 +0000
+Label: ocpanel
+Origin: packages.ocpanel.app
+Suite: stable
+MD5Sum:
+ 181dfda84153a7a688d4295a4ae038af             1437 main/binary-amd64/Packages
+ b902f4967d43fecc8950aee7ba189254              755 main/binary-amd64/Packages.gz
+ 9d84a45b9b5a224140c7a4ebe59811dd             1437 main/binary-arm64/Packages
+ 875d8715fb16f77002959b9746c6249c              757 main/binary-arm64/Packages.gz
+ 2c78d70ad10467c78068ae051a325ede             1437 main/binary-armhf/Packages
+ 99b2779b13ab3b6fdb836428487a36d7              754 main/binary-armhf/Packages.gz
+SHA1:
+ 38c283ec33b0e39423369cbf992ede221744547b             1437 main/binary-amd64/Packages
+ ff2cdaae456961e96080155dcf09ea4b945407d2              755 main/binary-amd64/Packages.gz
+ eed825c6df9003897222dc302f8541dcdb813ead             1437 main/binary-arm64/Packages
+ d4d4ce3bc9e8929a4fb0e29b8b255a2870b89038              757 main/binary-arm64/Packages.gz
+ 56525efa89916639310d64b78633c228f4887dc8             1437 main/binary-armhf/Packages
+ 5578557311073a4ec2b34b7a70ed6067ffd7f8a7              754 main/binary-armhf/Packages.gz
+SHA256:
+ 09d014ffff1abf0febf2d24e393addd2534f74defd1d346cb64fae398df89495             1437 main/binary-amd64/Packages
+ f9d0e4ccaf02ed2ff1f35a8d2d66e5fc4783a665660f7b639876496d49d03b39              755 main/binary-amd64/Packages.gz
+ 787401479d6134f4b312512ccb008d83b114174f90a315571560b111d66ba2e5             1437 main/binary-arm64/Packages
+ 2df91f5d3f195bba66090a0c1451711ec54fe20cedb9ba43ce99b011000c0bc9              757 main/binary-arm64/Packages.gz
+ 754ef09e12556256f87a980a92f63f674da9988c7ff56b4ec2a589c5f3995a3b             1437 main/binary-armhf/Packages
+ 09134d9520b12887b5e72a73d7cd47d1b0a229ad521aed09695d388e1bcb633d              754 main/binary-armhf/Packages.gz
+SHA512:
+ b4e31f676bbd7e999a57bbda00ed252d3c821fc21a0f1883471bf84ee59c6e0781b3d68cf9025a20bb1c422b435cf4a06c3d1660e29aae354aab867ac293286d             1437 main/binary-amd64/Packages
+ 49cafa6ce92d2c63c46875a7ef71f0f0cb0662fb1e4f5f3b64b513d1509e30c116e595d623d99270cd0e016e77d65552b200c1efc8f0df216b9820f0e2d62325              755 main/binary-amd64/Packages.gz
+ ea09fb11821c3d74cd0d6d86897802a05f9402740e773741c71b07b60d7da878c6b0a7f198028df9f9074da07f45bc5bc8b04fcd00a64c9a8ba68476d35d90d1             1437 main/binary-arm64/Packages
+ 33a93b0906876203a6f72383ff98a9c1dd4ac24b6ba1d0c3df5cf1d9e60cd26bc6b7c196f86cfdf2a718255e56ee29e40aa18d027603a87b6f9ef41c69899914              757 main/binary-arm64/Packages.gz
+ 3d2f28e02e83bbbfdc83b1179e8cabe8faf4ba4ce8e34f17fd609e97d8c776841c1387b7ba2e238f23ea23b6b9855a46417231def1f8e8e529f7e61d259d59a5             1437 main/binary-armhf/Packages
+ ffe303d1ba920cc63786eb6ee0b3a12991d46c9f3fdd2c2d87d0aca6dd948aa04eee6574556db0db974ffe6097a3e4c974395b40f34a944c81524724d622cd58              754 main/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRVa/Bl/1GCmiLRmWLgqPoX5oSQ6wUCazGIrwAKCRDgqPoX5oSQ
+61BUAP4o7xM9cz5OWVrnTONosGsGO4A3zOwWduyGqL1EsmnduQD9FOA1X1fDXiNl
+J7i6q234W2fTmpbJGREY6o833fgl0A8=
+=uOxi
+-----END PGP SIGNATURE-----

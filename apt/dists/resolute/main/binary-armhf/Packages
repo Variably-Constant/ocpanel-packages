@@ -1,0 +1,76 @@
+Package: libopenconnect-dev
+Architecture: armhf
+Version: 9.21-1+ocpanel3~resolute
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 80
+Depends: liblz4-dev, libopenconnect5 (= 9.21-1+ocpanel3~resolute), libp11-kit-dev, libpcsclite-dev, libproxy-dev, libpskc-dev, libstoken-dev, libxml2-dev, zlib1g-dev
+Filename: pool/main/o/openconnect/resolute/libopenconnect-dev_9.21-1+ocpanel3~resolute_armhf.deb
+Size: 32614
+MD5sum: 1e6384e743046afde1396de48609b4bd
+SHA1: 52ce56c780c6714d0cd17a160e4de8560af87ca8
+SHA256: ffa598dc2f44d66eecdd09fcfa98f79060d46d92c507ce600580fb5d4f92d3e6
+SHA512: 149e5b26c8cd97eefdc763063a8f94d7a5b7d82eef87d8d941d4dc1443b7906180600ac83b9ecc0710a32d19c3a1584b4759ff8c9842dcb3cf2755784fc77a94
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - development files
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the header and development files.
+
+Package: libopenconnect5
+Architecture: armhf
+Version: 9.21-1+ocpanel3~resolute
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 2036
+Depends: libc6 (>= 2.43), libgmp10 (>= 2:6.3.0+dfsg), libgssapi-krb5-2 (>= 1.17), libhogweed6t64 (>= 3.10~), libidn2-0 (>= 2.0.0), liblz4-1 (>= 0.0~r130), libnettle8t64 (>= 3.10~), libp11-kit0 (>= 0.25.1), libpcsclite1 (>= 1.3.0), libproxy1v5 (>= 0.5.3), libpskc0t64 (>= 2.6.4), libstoken1t64 (>= 0.6), libtasn1-6 (>= 4.14), libtss2-esys-3.0.2-0t64 (>= 2.3.1), libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tctildr0t64 (>= 3.0.1), libunistring5 (>= 1.1), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.2.0)
+Recommends: ca-certificates
+Filename: pool/main/o/openconnect/resolute/libopenconnect5_9.21-1+ocpanel3~resolute_armhf.deb
+Size: 1164904
+MD5sum: 77fbb35612f7038716062bcfee463e11
+SHA1: 66624f27304fb3ec737dc83b446c2be5f911c4f5
+SHA256: d847aff57cf109eebfd21746a5d5ffffb9f9727b7fe60366ca7244992c774e21
+SHA512: 22e52916848fa2dcf33e86e925840eb320f79f36a1913b54e582c262a8f7b3fd00aa16bf786f268ede854cb82e1b73874f5cb82b7c11159b9de34e84fe1be9a2
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - shared library (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the shared library, which NetworkManager's OpenConnect
+ plugin uses. The library contains a GnuTLS of its own, built with leancrypto
+ for ML-KEM key exchange, and a nettle of its own on a release whose nettle is
+ older than GnuTLS needs.
+
+Package: openconnect
+Architecture: armhf
+Version: 9.21-1+ocpanel3~resolute
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 4593
+Depends: libopenconnect5 (= 9.21-1+ocpanel3~resolute), procps, vpnc-scripts, libc6 (>= 2.38), libproxy1v5 (>= 0.5.3), libxml2-16 (>= 2.14.1)
+Recommends: python3
+Suggests: bash-completion, xdg-utils
+Filename: pool/main/o/openconnect/resolute/openconnect_9.21-1+ocpanel3~resolute_armhf.deb
+Size: 788368
+MD5sum: 79cf93a9b70de345bd548d002ecc3819
+SHA1: 909afc80d5d1061708c1d02d8158d270e3c9ceb2
+SHA256: 3ed09bbf04ce9145ce32802600d2dc77928c4cc7138ad13039057309c65cd43c
+SHA512: 33b40d67e85c32dfd395096a861b952df8955fe3b35fc9304a4a38fa587eaf31663f0f9526d63b795ff661bc114b9a568b1fe617b2d5255a5ab3e28ac8ac1d02
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This build has a GnuTLS of its own inside of libopenconnect, built with
+ leancrypto for ML-KEM key exchange and ML-DSA keys, and with a nettle of its
+ own on a release whose nettle is older than GnuTLS needs. The system's GnuTLS
+ stays as it is.
+

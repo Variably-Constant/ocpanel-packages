@@ -1,0 +1,35 @@
+Package: ocpanel-witness
+Architecture: arm64
+Version: 1.3.0-1
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 47618
+Depends: gnutls-bin
+Filename: pool/main/o/ocpanel/ocpanel-witness_1.3.0-1_arm64.deb
+Size: 21254718
+MD5sum: 631d29ef6c9c7171d2b215d0068d827c
+SHA1: a3d04c6eaa5aed9b989c04efa7b9f2e61dfe4777
+SHA256: 57499216ae6097d25759be2ac6f2cadff9c89463e1f07e3a0ca1c7c1387dfe95
+SHA512: 6aec44bb3a01ada3cc559075b9f3cde190ed9b22047e21d891e7d76360d13c9b79f387ba5961c06857462acf2e364abe118bc712f707faba91e0e8b39587a11a
+Homepage: https://github.com/Variably-Constant/ocpanel
+Description: The witness of an ocpanel failover cluster, for a host without ocserv
+
+Package: ocpanel
+Architecture: arm64
+Version: 1.3.0-1
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 47642
+Depends: ocserv, nftables, gnutls-bin
+Suggests: suricata
+Filename: pool/main/o/ocpanel/ocpanel_1.3.0-1_arm64.deb
+Size: 21262324
+MD5sum: 7de28b998d068b863bcb807a67e49ff1
+SHA1: 30a7425647239d15f4a5d7c791bd2f0ee3d0ad13
+SHA256: ef4e505705ee6f19ebade4cfc008954da1093949e9a70031672f725a89304ad2
+SHA512: 604e3170f85f80f980e0674c3722466b29c15270a95fce8e5dc3aca5ab63cc727eba828760b80ae9a0f8b6199ccc94f2a2fd0d0083aa56ed1c0efc933dbc6613
+Homepage: https://github.com/Variably-Constant/ocpanel
+Description: A web admin panel and user portal for an OpenConnect VPN server
+

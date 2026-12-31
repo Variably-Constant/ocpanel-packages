@@ -1,0 +1,107 @@
+Package: ocserv
+Architecture: amd64
+Version: 1.6.1-1+ocpanel4
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 5590
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: ssl-cert, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.38), libcjose0 (>= 0.6.0), libcrypt1 (>= 1:4.1.0), libcurl3t64-gnutls (>= 7.16.2), libev4t64 (>= 1:4.04), libgmp10 (>= 2:6.3.0+dfsg), libgssapi-krb5-2 (>= 1.14+dfsg), libhogweed6t64 (>= 3.10~), libidn2-0 (>= 2.0.0), libjansson4 (>= 2.14), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), liblz4-1 (>= 0.0~r130), libmaxminddb0 (>= 1.0.2), libnettle8t64 (>= 3.10~), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7), liboath0t64 (>= 1.8.0), libp11-kit0 (>= 0.25.1), libpam0g (>= 0.99.7.1), libprotobuf-c1 (>= 1.0.1), libradcli4 (>= 1.2.11), libreadline8t64 (>= 6.0), libseccomp2 (>= 0.0.0~20120605), libsystemd0, libtalloc2 (>= 2:2.6.0), libtasn1-6 (>= 4.14), libunistring5 (>= 1.1)
+Recommends: ca-certificates, dnsmasq, iproute2, iputils-ping | inetutils-ping
+Suggests: freeradius, haproxy
+Filename: pool/main/o/ocserv/ocserv_1.6.1-1+ocpanel4_amd64.deb
+Size: 2303636
+MD5sum: 4fd68c0dad2db043e528bc16f6812829
+SHA1: 12b3e8973f1b98d8fc05d511aab79966343eaa27
+SHA256: 763f31296a9ad39ef6aeffa8eebd395f142b1371c9d1ad357ba72be93d3607da
+SHA512: 3e84684db0928eec0abed1074fbe68e05e3e8a5fcec68447c1126cbfdab31c3420bf12accf1760fe4e41d8cf42bdead54a0ba888f13b668a39b95651df91e237
+Homepage: https://ocserv.openconnect-vpn.net/
+Description: OpenConnect VPN server (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect server (ocserv) is an SSL VPN server. Its purpose is to be a
+ secure, small, fast and configurable VPN server. It implements the OpenConnect
+ SSL VPN protocol, and has also (currently experimental) compatibility with
+ clients using the AnyConnect SSL VPN protocol. The OpenConnect VPN protocol
+ uses the standard IETF security protocols such as TLS 1.2, and Datagram TLS to
+ provide the secure VPN service.
+ .
+ This build has ocpanel's patches and links ocserv to a GnuTLS of its own
+ in /usr/lib/ocserv/gnutls, built with leancrypto for ML-KEM key exchange and
+ ML-DSA keys, with the certtool and gnutls-cli built with it. The system's
+ GnuTLS stays as it is.
+
+Package: libopenconnect-dev
+Architecture: amd64
+Version: 9.21-1+ocpanel3~trixie
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 80
+Depends: liblz4-dev, libopenconnect5 (= 9.21-1+ocpanel3~trixie), libp11-kit-dev, libpcsclite-dev, libproxy-dev, libpskc-dev, libstoken-dev, libxml2-dev, zlib1g-dev
+Filename: pool/main/o/openconnect/trixie/libopenconnect-dev_9.21-1+ocpanel3~trixie_amd64.deb
+Size: 32376
+MD5sum: 5663d2bf9ad63adedde1e2f641771318
+SHA1: b2d920f86b12af879c2838733c24af9dbb346af7
+SHA256: 0afd8745234e5b69736c2262c4bf752a9d7295566b5205bfcedb92e5e58a2e05
+SHA512: db79b3eab52306eac0a86fe18f6a70842a003cd674abb3943367e392ed13d880fdfaf182f5feb0e624e885c36c989c466c11cd4caf8e078f3ca8e39dbee61e21
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - development files
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the header and development files.
+
+Package: libopenconnect5
+Architecture: amd64
+Version: 9.21-1+ocpanel3~trixie
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openconnect
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 2836
+Depends: libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libgssapi-krb5-2 (>= 1.17), libhogweed6t64 (>= 3.10~), libidn2-0 (>= 2.0.0), liblz4-1 (>= 0.0~r130), libnettle8t64 (>= 3.10~), libp11-kit0 (>= 0.25.1), libpcsclite1 (>= 1.3.0), libproxy1v5 (>= 0.5.3), libpskc0t64 (>= 2.6.4), libstoken1t64 (>= 0.6), libtasn1-6 (>= 4.14), libtss2-esys-3.0.2-0t64 (>= 2.3.1), libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tctildr0t64 (>= 3.0.1), libunistring5 (>= 1.1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0)
+Recommends: ca-certificates
+Filename: pool/main/o/openconnect/trixie/libopenconnect5_9.21-1+ocpanel3~trixie_amd64.deb
+Size: 1184560
+MD5sum: 4996d96ef8e076d44a29119ca93692cf
+SHA1: b3f984e99e6252f149e0557b5599b073ac14f7f9
+SHA256: 757b2042dd30e60ef8c1d43f0adc554e281b2a30f7a3c247d24f750004024063
+SHA512: 0363fbd831cdd93dc96a7e7834ef40a0cbf7a42288c62f516ffedb77ce5c2b7df407dbda5ce0fd87f310c5df86b93d89c5c7022762f7902a9902594a7ecce5da
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs - shared library (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This package provides the shared library, which NetworkManager's OpenConnect
+ plugin uses. The library contains a GnuTLS of its own, built with leancrypto
+ for ML-KEM key exchange, and a nettle of its own on a release whose nettle is
+ older than GnuTLS needs.
+
+Package: openconnect
+Architecture: amd64
+Version: 9.21-1+ocpanel3~trixie
+Priority: optional
+Section: net
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Installed-Size: 4602
+Depends: libopenconnect5 (= 9.21-1+ocpanel3~trixie), procps, vpnc-scripts, libc6 (>= 2.38), libproxy1v5 (>= 0.5.3), libxml2 (>= 2.7.4)
+Recommends: python3
+Suggests: bash-completion, xdg-utils
+Filename: pool/main/o/openconnect/trixie/openconnect_9.21-1+ocpanel3~trixie_amd64.deb
+Size: 741748
+MD5sum: acbac2aad4e91a7dd829d3172c02a490
+SHA1: b2947c8d0ad58b0f8fe7d62abab356f4448acf14
+SHA256: 09dd5218d73071f553e5f5ec8c5ed6a474992cc55073d59845ec623818bf1e9b
+SHA512: fe6787aea636813881218e59e24a4e3daaf0e6f8ae6efd0b024c9d9b858335563af98a40a8eeebc43881271ab743e9dd64a1894416b04aa5e549c8114a86d41e
+Homepage: https://www.infradead.org/openconnect/
+Description: open client for various network vendors SSL VPNs (GnuTLS 3.8.14, leancrypto 1.9.1)
+ OpenConnect is an SSL VPN client initially created to support Cisco's
+ AnyConnect SSL VPN, and the client for the OpenConnect VPN server, ocserv.
+ .
+ This build has a GnuTLS of its own inside of libopenconnect, built with
+ leancrypto for ML-KEM key exchange and ML-DSA keys, and with a nettle of its
+ own on a release whose nettle is older than GnuTLS needs. The system's GnuTLS
+ stays as it is.
+

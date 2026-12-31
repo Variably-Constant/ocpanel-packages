@@ -1,0 +1,76 @@
+Package: ocserv
+Format: 3.0 (quilt)
+Binary: ocserv
+Architecture: any
+Version: 1.6.1-1+ocpanel4
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-installsysusers, gperf, libbrotli-dev, libcjose-dev, libcrypt-dev, libcurl4-gnutls-dev, libev-dev, libidn2-dev, libjansson-dev, libkrb5-dev, libllhttp-dev, liblz4-dev, libmaxminddb-dev, libnl-route-3-dev [linux-any], liboath-dev, libp11-kit-dev, libpam0g-dev, libprotobuf-c-dev, libradcli-dev (>= 1.2.5), libreadline-dev, libseccomp-dev [linux-any], libsystemd-dev, libtalloc-dev, libtasn1-6-dev, libunistring-dev, libzstd-dev, meson, nettle-dev, ninja-build, pkgconf, protobuf-c-compiler, ronn, zlib1g-dev
+Homepage: https://ocserv.openconnect-vpn.net/
+Directory: pool/main/o/ocserv
+Package-List:
+ ocserv deb net optional arch=any
+Files:
+ dc2f7656dd6ccfddcd6d4459aa46d799 1923 ocserv_1.6.1-1+ocpanel4.dsc
+ 03120af35e75d2d218acc0d494b10505 7375044 ocserv_1.6.1.orig-gnutls.tar.xz
+ 1f2f73be855bb934e5fe6ea890b1ff12 43963924 ocserv_1.6.1.orig-leancrypto.tar.xz
+ 0d43b9c4002235213fbee80fbc124ef9 810984 ocserv_1.6.1.orig.tar.xz
+ ec256cafbee897c4af93fe5252105edb 72864 ocserv_1.6.1-1+ocpanel4.debian.tar.xz
+Checksums-Sha1:
+ f42b57ce94de66e56940887566bd1ca4faa2ac83 1923 ocserv_1.6.1-1+ocpanel4.dsc
+ 36f877ba91514623e5270a5d39a499e3d7a14226 7375044 ocserv_1.6.1.orig-gnutls.tar.xz
+ e42e4f90b2851591d7eb70928aa3da06defa9295 43963924 ocserv_1.6.1.orig-leancrypto.tar.xz
+ cd878e34e095b74c97bdbf49472852fe40f9d51e 810984 ocserv_1.6.1.orig.tar.xz
+ a4dfb1457f83491584e54c1fbdfcb329b8ca5f84 72864 ocserv_1.6.1-1+ocpanel4.debian.tar.xz
+Checksums-Sha256:
+ 17883fa6a241b341835335f782d004e9d68bedfafb9b6e4dfd17b54960d90596 1923 ocserv_1.6.1-1+ocpanel4.dsc
+ 7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a 7375044 ocserv_1.6.1.orig-gnutls.tar.xz
+ 2bf6e1905fdca1f362ed53fe61a34ee1ba8421ba2cc5aee79560f0761a278e5d 43963924 ocserv_1.6.1.orig-leancrypto.tar.xz
+ a4d9952852e6db7b2607af9187d34ce5559a4bf21873826a876a1c71ba6fa2af 810984 ocserv_1.6.1.orig.tar.xz
+ 5e871cd8c9d0697df76e788f498e990d8486c348f52093aecf46bcf0f6466c9a 72864 ocserv_1.6.1-1+ocpanel4.debian.tar.xz
+Checksums-Sha512:
+ 5d32eb0dde2c04b8e74874b6f2fdfe5ebe6c652861968ac855b4be2e1dd1379b920a976edad7b68c6d6e2b1e01a6e22042c6acb2643b09649c41b362bb6f3ebe 1923 ocserv_1.6.1-1+ocpanel4.dsc
+ d28911cb6176ada9d90e5611f065d8a56744cc63771ca73a0544f4cf07eb4e33c6c07debd3ef471ffe8fa0fbf327ff8393a998c95c64ddae788514adc5d8f266 7375044 ocserv_1.6.1.orig-gnutls.tar.xz
+ 5daf398a5cdab67802da8e93e36c8a8917abdbc18e9ba9f4f83c7282d4dd7f59bfb9b53e3e07a27b5959631479ec686032e6c4a8a54771add77cf0ed4ca7eef7 43963924 ocserv_1.6.1.orig-leancrypto.tar.xz
+ 1dafe01f18159b890e8dd5f24a5d3637702c26457eca3900e71ae391f665976b63cee60c6141dabcfc3b5f7991c600ce7b769b2a897bb2ad207c6e8e70c8e774 810984 ocserv_1.6.1.orig.tar.xz
+ 488b8615e2f2722d56d897a5b2a34c14ff06db7415f890b1e2b14de7f5ec4b10bb1a389dd599503b134de732f6ac1f456926795b69569830285def633741fc95 72864 ocserv_1.6.1-1+ocpanel4.debian.tar.xz
+
+Package: openconnect
+Format: 3.0 (quilt)
+Binary: openconnect, libopenconnect5, libopenconnect-dev
+Architecture: any
+Version: 9.21-1+ocpanel3~trixie
+Maintainer: Variably Constant <admin@variablyconstant.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), groff, libbrotli-dev, libgmp-dev, libidn2-dev, libkrb5-dev, liblz4-dev, libp11-kit-dev, libpcsclite-dev, libproxy-dev, libpskc-dev, libstoken-dev, libtasn1-6-dev, libtss2-dev, libunistring-dev, libxml2-dev, libzstd-dev, m4, meson, nettle-dev, ninja-build, pkgconf, python3:any, xdg-utils, zlib1g-dev
+Homepage: https://www.infradead.org/openconnect/
+Directory: pool/main/o/openconnect/trixie
+Package-List:
+ libopenconnect-dev deb libdevel optional arch=any
+ libopenconnect5 deb libs optional arch=any
+ openconnect deb net optional arch=any
+Files:
+ b8a0ffd316677a0af94553b724f60de7 1929 openconnect_9.21-1+ocpanel3~trixie.dsc
+ 03120af35e75d2d218acc0d494b10505 7375044 openconnect_9.21.orig-gnutls.tar.xz
+ 1f2f73be855bb934e5fe6ea890b1ff12 43963924 openconnect_9.21.orig-leancrypto.tar.xz
+ 5788d750d9f7229b8e8f47c42f0cee2f 3079316 openconnect_9.21.orig.tar.gz
+ 565208b3196289e57a3834c74009ab9a 7976 openconnect_9.21-1+ocpanel3~trixie.debian.tar.xz
+Checksums-Sha1:
+ c06aaa32a634fc4942d4a62110a248075e6f9733 1929 openconnect_9.21-1+ocpanel3~trixie.dsc
+ 36f877ba91514623e5270a5d39a499e3d7a14226 7375044 openconnect_9.21.orig-gnutls.tar.xz
+ e42e4f90b2851591d7eb70928aa3da06defa9295 43963924 openconnect_9.21.orig-leancrypto.tar.xz
+ be42f070b7041e5c4d176f6e9acc957209552659 3079316 openconnect_9.21.orig.tar.gz
+ 10c56a8c5e3cd0645419bf17cf0a333571abd3f8 7976 openconnect_9.21-1+ocpanel3~trixie.debian.tar.xz
+Checksums-Sha256:
+ 58dd4f015eba43c0857b02fa956042923bbacf70326b057ed7a87b723250c744 1929 openconnect_9.21-1+ocpanel3~trixie.dsc
+ 7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a 7375044 openconnect_9.21.orig-gnutls.tar.xz
+ 2bf6e1905fdca1f362ed53fe61a34ee1ba8421ba2cc5aee79560f0761a278e5d 43963924 openconnect_9.21.orig-leancrypto.tar.xz
+ 5b32369467db6e5f317aa1ed12cfcbb81ed00bdbc765450b6bfcbdc300944a58 3079316 openconnect_9.21.orig.tar.gz
+ 5c5f10147c7edfe81d544d7af8f30174ce7a990658977cc917dd8bef893455f9 7976 openconnect_9.21-1+ocpanel3~trixie.debian.tar.xz
+Checksums-Sha512:
+ 72ab8c1d250d713232d79fdbec3e601baa75000335f407153dc4a3f0c64c21f0fed1c63b3d54021128c115158558b0ebf0eaeb1cac6ff5589808144676a7518a 1929 openconnect_9.21-1+ocpanel3~trixie.dsc
+ d28911cb6176ada9d90e5611f065d8a56744cc63771ca73a0544f4cf07eb4e33c6c07debd3ef471ffe8fa0fbf327ff8393a998c95c64ddae788514adc5d8f266 7375044 openconnect_9.21.orig-gnutls.tar.xz
+ 5daf398a5cdab67802da8e93e36c8a8917abdbc18e9ba9f4f83c7282d4dd7f59bfb9b53e3e07a27b5959631479ec686032e6c4a8a54771add77cf0ed4ca7eef7 43963924 openconnect_9.21.orig-leancrypto.tar.xz
+ 1442139e8a15be604cab7be552a3e7fe9ed68a678c9253f5cb335cd8ae28493ae1296b5481e93db4873d7d45135f8345276c81295961c73c5865cc481cb7d1e4 3079316 openconnect_9.21.orig.tar.gz
+ 92f53ca0a545a35d152aa8f843ddb3a40fdd0e76a78591b7e9d7c2c15d92580145e1a3559c5b1b8e62a0e8b3e327a2c7ee85072ff8a470bd2d75f43b7d9f70d5 7976 openconnect_9.21-1+ocpanel3~trixie.debian.tar.xz
+
